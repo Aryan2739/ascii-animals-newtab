@@ -2,7 +2,9 @@
 
 A zero-dependency **Chrome Extension (Manifest V3)** that replaces your blank New Tab page with a living, interactive ASCII-character ecosystem rendered on an HTML5 Canvas.
 
-> Watch the demo video in [`demo.mp4`](./demo.mp4).
+[![ASCII Animals New Tab Demo](./demo.gif)](./demo.mp4)
+
+<sub>Click the preview above for the full 1080p video with sound ([`demo.mp4`](./demo.mp4)).</sub>
 
 ## Features
 
